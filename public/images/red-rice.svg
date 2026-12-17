@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Lal Chal Red Rice 5kg">
+  <defs>
+    
+  <linearGradient id="honeyGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd978"/><stop offset=".45" stop-color="#eaa628"/><stop offset="1" stop-color="#a7620d"/></linearGradient>
+  <linearGradient id="honeyDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8922c"/><stop offset=".45" stop-color="#9d5b12"/><stop offset="1" stop-color="#5b3107"/></linearGradient>
+  <linearGradient id="oilGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe58a"/><stop offset=".5" stop-color="#efb21e"/><stop offset="1" stop-color="#c07a08"/></linearGradient>
+  <linearGradient id="gheeCream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7da"/><stop offset=".5" stop-color="#f5de97"/><stop offset="1" stop-color="#d5aa54"/></linearGradient>
+  <linearGradient id="gurGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d28a3e"/><stop offset=".5" stop-color="#9a561b"/><stop offset="1" stop-color="#6a350d"/></linearGradient>
+  <linearGradient id="gurInner" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b76a"/><stop offset="1" stop-color="#d08b3d"/></linearGradient>
+  <linearGradient id="lidGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e19d"/><stop offset=".45" stop-color="#cb9236"/><stop offset="1" stop-color="#8a5918"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9a25d"/><stop offset=".5" stop-color="#b97a35"/><stop offset="1" stop-color="#8d5723"/></linearGradient>
+  <linearGradient id="labelCream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#efe0c4"/></linearGradient>
+  <linearGradient id="ceramic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".55" stop-color="#efe0c8"/><stop offset="1" stop-color="#d3bc98"/></linearGradient>
+  <linearGradient id="ceramicDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#725a48"/><stop offset="1" stop-color="#3a2a20"/></linearGradient>
+  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#88a95f"/><stop offset="1" stop-color="#456a36"/></linearGradient>
+  <linearGradient id="leafDark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d8049"/><stop offset="1" stop-color="#2c4a2b"/></linearGradient>
+  <linearGradient id="dateGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b482d"/><stop offset=".5" stop-color="#47271a"/><stop offset="1" stop-color="#28140d"/></linearGradient>
+  <linearGradient id="almond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d59a62"/><stop offset=".55" stop-color="#9b6339"/><stop offset="1" stop-color="#734423"/></linearGradient>
+  <linearGradient id="tinGreen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#587c58"/><stop offset=".45" stop-color="#34533b"/><stop offset="1" stop-color="#1e3527"/></linearGradient>
+  <linearGradient id="burlap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3c492"/><stop offset=".55" stop-color="#c79a60"/><stop offset="1" stop-color="#a77a45"/></linearGradient>
+  <linearGradient id="cork" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9ac72"/><stop offset=".55" stop-color="#b07e45"/><stop offset="1" stop-color="#8a5c2e"/></linearGradient>
+  <linearGradient id="dalGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f39758"/><stop offset=".5" stop-color="#dd6c38"/><stop offset="1" stop-color="#b94e22"/></linearGradient>
+  <linearGradient id="spiceGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9b512b"/><stop offset=".5" stop-color="#6f3519"/><stop offset="1" stop-color="#4a210f"/></linearGradient>
+  <linearGradient id="cane" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3aa6d"/><stop offset="1" stop-color="#b1834a"/></linearGradient>
+  <linearGradient id="caneLight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5c18b"/><stop offset="1" stop-color="#c99a5e"/></linearGradient>
+  <radialGradient id="floor" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5a3b12" stop-opacity=".42"/><stop offset="1" stop-color="#5a3b12" stop-opacity="0"/></radialGradient>
+
+    <linearGradient id="bg-rice" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eae6d5"/><stop offset="1" stop-color="#d6d1b6"/></linearGradient>
+    <radialGradient id="glow-rice" cx="50%" cy="44%" r="55%"><stop offset="0" stop-color="#fff" stop-opacity=".52"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg-rice)"/>
+  <circle cx="400" cy="355" r="288" fill="url(#glow-rice)"/>
+  <circle cx="400" cy="355" r="272" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <circle cx="400" cy="355" r="296" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 11" stroke-linecap="round"/>
+  <path d="M40 90 C90 40 150 30 210 42" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="400" cy="664" rx="250" ry="46" fill="url(#floor)"/>
+  <g transform="translate(76 30) scale(1.56)"><g transform="translate(0 0) scale(1)">
+    <g transform="translate(42 352) rotate(-152) scale(0.92)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(346 342) rotate(-24) scale(0.82)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <ellipse cx="200" cy="388" rx="148" ry="22" fill="#4a2c0a" opacity=".2"/>
+    <defs><clipPath id="riceClip"><path d="M128 222 C142 168 176 146 200 142 C224 146 258 168 272 222 Z"/></clipPath></defs>
+    <path d="M128 222 C142 168 176 146 200 142 C224 146 258 168 272 222 Z" fill="#b44a32"/>
+    <path d="M152 204 C162 176 180 160 200 152" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="6" stroke-linecap="round"/>
+    <g clip-path="url(#riceClip)"><circle cx="155.3" cy="182.3" r="2.5" fill="#c0563a" opacity="0.73"/><circle cx="244.4" cy="208.3" r="3.7" fill="#b4482d" opacity="0.67"/><circle cx="230.4" cy="188.2" r="2.8" fill="#dd7a5a" opacity="0.69"/><circle cx="241.7" cy="217.2" r="2.9" fill="#c0563a" opacity="0.67"/><circle cx="187.7" cy="195.2" r="3.5" fill="#c0563a" opacity="0.71"/><circle cx="183.8" cy="156.1" r="3.0" fill="#9f3c26" opacity="0.90"/><circle cx="172.2" cy="183.2" r="2.7" fill="#9f3c26" opacity="0.85"/><circle cx="145.5" cy="199.8" r="3.5" fill="#c0563a" opacity="0.88"/><circle cx="218.4" cy="207.7" r="2.8" fill="#c0563a" opacity="0.81"/><circle cx="257.5" cy="218.9" r="3.1" fill="#dd7a5a" opacity="0.88"/><circle cx="156.1" cy="190.4" r="2.8" fill="#dd7a5a" opacity="0.65"/><circle cx="256.8" cy="203.9" r="3.1" fill="#c0563a" opacity="0.76"/><circle cx="180.0" cy="180.4" r="4.3" fill="#dd7a5a" opacity="0.62"/><circle cx="201.5" cy="155.0" r="4.0" fill="#dd7a5a" opacity="0.86"/><circle cx="260.7" cy="211.3" r="3.0" fill="#dd7a5a" opacity="0.89"/><circle cx="231.4" cy="208.7" r="3.4" fill="#dd7a5a" opacity="0.59"/><circle cx="196.9" cy="191.2" r="4.4" fill="#9f3c26" opacity="0.89"/><circle cx="260.6" cy="214.6" r="3.3" fill="#dd7a5a" opacity="0.85"/><circle cx="167.8" cy="171.3" r="2.7" fill="#b4482d" opacity="0.77"/><circle cx="211.2" cy="196.0" r="3.9" fill="#c0563a" opacity="0.66"/><circle cx="227.5" cy="168.6" r="2.5" fill="#dd7a5a" opacity="0.86"/><circle cx="174.7" cy="160.8" r="3.4" fill="#c0563a" opacity="0.81"/><circle cx="141.4" cy="193.3" r="4.1" fill="#9f3c26" opacity="0.69"/><circle cx="186.7" cy="178.3" r="2.7" fill="#9f3c26" opacity="0.81"/><circle cx="174.4" cy="161.1" r="3.8" fill="#b4482d" opacity="0.87"/><circle cx="253.5" cy="191.8" r="4.0" fill="#9f3c26" opacity="0.88"/><circle cx="206.2" cy="187.9" r="3.7" fill="#dd7a5a" opacity="0.89"/><circle cx="180.5" cy="198.0" r="2.6" fill="#dd7a5a" opacity="0.67"/><circle cx="179.2" cy="192.2" r="3.7" fill="#b4482d" opacity="0.76"/><circle cx="152.2" cy="192.3" r="3.3" fill="#dd7a5a" opacity="0.82"/><circle cx="162.7" cy="182.5" r="2.9" fill="#b4482d" opacity="0.57"/><circle cx="249.3" cy="186.3" r="3.4" fill="#dd7a5a" opacity="0.93"/><circle cx="260.2" cy="221.6" r="3.0" fill="#c0563a" opacity="0.72"/></g>
+    <path d="M124 224 C112 268 104 308 104 344 Q104 386 148 388 L252 388 Q296 386 296 344 C296 308 288 268 276 224 Z" fill="url(#burlap)" stroke="#8b6438" stroke-opacity=".4" stroke-width="2"/>
+    <g stroke="#7d5a31" stroke-opacity=".16" stroke-width="2" fill="none">
+      <path d="M112 300 Q200 322 288 300"/><path d="M110 330 Q200 354 290 330"/><path d="M126 250 Q200 270 274 250"/>
+      <line x1="156" y1="252" x2="146" y2="380"/><line x1="244" y1="252" x2="254" y2="380"/>
+    </g>
+    <path d="M118 218 Q200 250 282 218 L284 242 Q200 274 116 242 Z" fill="#c59762" stroke="#8b6438" stroke-opacity=".4" stroke-width="2"/>
+    <path d="M128 226 Q200 254 272 226" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/>
+    <path d="M122 258 Q200 284 278 258" fill="none" stroke="#6e4a28" stroke-width="4"/>
+    <g>
+    <rect x="139" y="264" width="122" height="106" rx="9.76" fill="url(#labelCream)" stroke="#c9ad7f" stroke-width="1.2"/>
+    <rect x="144" y="269" width="112" height="96" rx="7" fill="none" stroke="#a87525" stroke-opacity=".35" stroke-width="1"/>
+    <g transform="translate(200 282.02)">
+    <path d="M-3 1 C-3 -6 2 -10 9 -11 C10 -4 6 1 -1 1 Z" fill="#a87525"/>
+    <path d="M-6 5 C-2 0 2 -3 7 -5" stroke="#a87525" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+    <text x="200" y="296.86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" letter-spacing="2.6" fill="#a87525">SHUDDHO</text>
+    <line x1="175.6" x2="224.4" y1="305.34000000000003" y2="305.34000000000003" stroke="#a87525" stroke-opacity=".55" stroke-width="1"/>
+    <text x="200" y="327.1" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#3b2a15">Lal Chal</text><text x="200" y="344.7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#3b2a15">Red Rice</text>
+    <text x="200" y="362.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.6" font-weight="700" letter-spacing="1.1" fill="#8b6f4d">5 KG • FARM FRESH</text>
+  </g>
+    <g>
+      <ellipse cx="330" cy="386" rx="52" ry="15" fill="#4a2c0a" opacity=".16"/>
+      <path d="M292 350 Q330 402 368 350 Z" fill="url(#wood)" stroke="#7f562b" stroke-opacity=".3"/>
+      <ellipse cx="330" cy="350" rx="38" ry="12" fill="#d9b17a"/>
+      <path d="M300 350 C308 322 352 322 360 350 Z" fill="#b44a32"/>
+      <g fill="#da765a"><circle cx="318" cy="342" r="3"/><circle cx="332" cy="336" r="3.2"/><circle cx="344" cy="344" r="2.8"/><circle cx="326" cy="348" r="2.6"/><circle cx="340" cy="352" r="2.6"/></g>
+    </g>
+    <g><ellipse cx="76" cy="384" rx="5" ry="2.8" transform="rotate(-18 76 384)" fill="#b84a31"/><ellipse cx="92" cy="394" rx="5" ry="2.8" transform="rotate(16 92 394)" fill="#b84a31"/><ellipse cx="60" cy="392" rx="5" ry="2.8" transform="rotate(30 60 392)" fill="#b84a31"/><ellipse cx="112" cy="398" rx="5" ry="2.8" transform="rotate(-8 112 398)" fill="#b84a31"/><ellipse cx="44" cy="380" rx="5" ry="2.8" transform="rotate(18 44 380)" fill="#b84a31"/></g>
+  </g></g>
+</svg>

@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" role="img" aria-label="A still life of honey, ghee, mustard oil, gur and dates on a warm cream backdrop">
+  <defs>
+    
+  <linearGradient id="honeyGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd978"/><stop offset=".45" stop-color="#eaa628"/><stop offset="1" stop-color="#a7620d"/></linearGradient>
+  <linearGradient id="honeyDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8922c"/><stop offset=".45" stop-color="#9d5b12"/><stop offset="1" stop-color="#5b3107"/></linearGradient>
+  <linearGradient id="oilGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe58a"/><stop offset=".5" stop-color="#efb21e"/><stop offset="1" stop-color="#c07a08"/></linearGradient>
+  <linearGradient id="gheeCream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7da"/><stop offset=".5" stop-color="#f5de97"/><stop offset="1" stop-color="#d5aa54"/></linearGradient>
+  <linearGradient id="gurGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d28a3e"/><stop offset=".5" stop-color="#9a561b"/><stop offset="1" stop-color="#6a350d"/></linearGradient>
+  <linearGradient id="gurInner" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b76a"/><stop offset="1" stop-color="#d08b3d"/></linearGradient>
+  <linearGradient id="lidGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e19d"/><stop offset=".45" stop-color="#cb9236"/><stop offset="1" stop-color="#8a5918"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9a25d"/><stop offset=".5" stop-color="#b97a35"/><stop offset="1" stop-color="#8d5723"/></linearGradient>
+  <linearGradient id="labelCream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#efe0c4"/></linearGradient>
+  <linearGradient id="ceramic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".55" stop-color="#efe0c8"/><stop offset="1" stop-color="#d3bc98"/></linearGradient>
+  <linearGradient id="ceramicDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#725a48"/><stop offset="1" stop-color="#3a2a20"/></linearGradient>
+  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#88a95f"/><stop offset="1" stop-color="#456a36"/></linearGradient>
+  <linearGradient id="leafDark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d8049"/><stop offset="1" stop-color="#2c4a2b"/></linearGradient>
+  <linearGradient id="dateGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b482d"/><stop offset=".5" stop-color="#47271a"/><stop offset="1" stop-color="#28140d"/></linearGradient>
+  <linearGradient id="almond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d59a62"/><stop offset=".55" stop-color="#9b6339"/><stop offset="1" stop-color="#734423"/></linearGradient>
+  <linearGradient id="tinGreen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#587c58"/><stop offset=".45" stop-color="#34533b"/><stop offset="1" stop-color="#1e3527"/></linearGradient>
+  <linearGradient id="burlap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3c492"/><stop offset=".55" stop-color="#c79a60"/><stop offset="1" stop-color="#a77a45"/></linearGradient>
+  <linearGradient id="cork" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9ac72"/><stop offset=".55" stop-color="#b07e45"/><stop offset="1" stop-color="#8a5c2e"/></linearGradient>
+  <linearGradient id="dalGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f39758"/><stop offset=".5" stop-color="#dd6c38"/><stop offset="1" stop-color="#b94e22"/></linearGradient>
+  <linearGradient id="spiceGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9b512b"/><stop offset=".5" stop-color="#6f3519"/><stop offset="1" stop-color="#4a210f"/></linearGradient>
+  <linearGradient id="cane" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3aa6d"/><stop offset="1" stop-color="#b1834a"/></linearGradient>
+  <linearGradient id="caneLight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5c18b"/><stop offset="1" stop-color="#c99a5e"/></linearGradient>
+  <radialGradient id="floor" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5a3b12" stop-opacity=".42"/><stop offset="1" stop-color="#5a3b12" stop-opacity="0"/></radialGradient>
+
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e4c3"/><stop offset=".55" stop-color="#edd7ad"/><stop offset="1" stop-color="#dfbe86"/></linearGradient>
+    <radialGradient id="heroGlow" cx="50%" cy="40%" r="58%"><stop offset="0" stop-color="#fff" stop-opacity=".66"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="1120" fill="url(#heroBg)"/>
+  <circle cx="450" cy="470" r="390" fill="url(#heroGlow)"/>
+  <circle cx="450" cy="470" r="372" fill="#fff" opacity=".16"/>
+  <circle cx="450" cy="470" r="410" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+  <circle cx="450" cy="470" r="440" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+  <g opacity=".92">
+    <g transform="translate(8 96) rotate(34) scale(1.5)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(34 164) rotate(8) scale(1.2)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(892 250) rotate(152) scale(1.25)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(862 196) rotate(178) scale(0.95)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  </g>
+  <ellipse cx="450" cy="1022" rx="400" ry="82" fill="url(#floor)"/>
+  <path d="M0 968 C170 930 730 930 900 968 L900 1120 L0 1120 Z" fill="#b9502f" opacity=".13"/>
+  <path d="M0 1004 C200 964 700 964 900 1004" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+  <g transform="translate(30 196) scale(1.2)">
+    <g transform="translate(60 372) rotate(-155) scale(0.9)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(324 376) rotate(-24) scale(0.85)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <ellipse cx="200" cy="386" rx="108" ry="20" fill="#4a2c0a" opacity=".22"/>
+    <path d="M182 118 L182 152 C180 176 138 190 138 236 L138 344 Q138 386 178 388 L222 388 Q262 386 262 344 L262 236 C262 190 220 176 218 152 L218 118 Z" fill="url(#oilGold)" stroke="#8f621c" stroke-opacity=".4" stroke-width="2"/>
+    <ellipse cx="200" cy="376" rx="50" ry="10" fill="#6f4307" opacity=".22"/>
+    <path d="M166 190 C154 204 152 226 152 248" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="7" stroke-linecap="round"/>
+    <path d="M248 234 C252 268 252 308 246 338" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="5" stroke-linecap="round"/>
+    <rect x="174" y="102" width="52" height="24" rx="8" fill="#fff" fill-opacity=".3" stroke="#8f621c" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="176" y="58" width="48" height="50" rx="7" fill="url(#cork)" stroke="#7f562b" stroke-opacity=".4" stroke-width="2"/>
+    <rect x="183" y="63" width="10" height="38" rx="5" fill="#fff" opacity=".2"/>
+    <g>
+    <rect x="144" y="222" width="112" height="126" rx="8.96" fill="url(#labelCream)" stroke="#c9ad7f" stroke-width="1.2"/>
+    <rect x="149" y="227" width="102" height="116" rx="7" fill="none" stroke="#a87525" stroke-opacity=".35" stroke-width="1"/>
+    <g transform="translate(200 243.42000000000002)">
+    <path d="M-3 1 C-3 -6 2 -10 9 -11 C10 -4 6 1 -1 1 Z" fill="#a87525"/>
+    <path d="M-6 5 C-2 0 2 -3 7 -5" stroke="#a87525" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+    <text x="200" y="261.06" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" letter-spacing="2.6" fill="#a87525">SHUDDHO</text>
+    <line x1="177.6" x2="222.4" y1="271.14" y2="271.14" stroke="#a87525" stroke-opacity=".55" stroke-width="1"/>
+    <text x="200" y="297.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3b2a15">Deshi</text><text x="200" y="313.6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3b2a15">Mustard Oil</text>
+    <text x="200" y="339.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="700" letter-spacing="1.2" fill="#8b6f4d">5 L • COLD PRESSED</text>
+  </g>
+    <g>
+      <ellipse cx="102" cy="384" rx="46" ry="16" fill="#4a2c0a" opacity=".18"/>
+      <path d="M64 352 Q102 406 140 352 Z" fill="url(#wood)"/>
+      <ellipse cx="102" cy="352" rx="38" ry="12" fill="#f3c548"/>
+      <circle cx="78" cy="350" r="3.4" fill="#d39c1d"/><circle cx="96" cy="346" r="3.4" fill="#d39c1d"/><circle cx="118" cy="352" r="3.4" fill="#d39c1d"/><circle cx="86" cy="358" r="3.4" fill="#d39c1d"/><circle cx="108" cy="357" r="3.4" fill="#d39c1d"/><circle cx="128" cy="347" r="3.4" fill="#d39c1d"/>
+    </g>
+    <g stroke="#5e7d42" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M322 388 C320 350 328 322 344 298"/><path d="M318 388 C300 356 296 332 286 316"/>
+    </g>
+    <g transform="translate(344 292) scale(1)">
+    <g fill="#ffd45c">
+      <ellipse cx="0" cy="-10" rx="6" ry="9"/><ellipse cx="10" cy="0" rx="6" ry="9" transform="rotate(90 10 0)"/>
+      <ellipse cx="0" cy="10" rx="6" ry="9"/><ellipse cx="-10" cy="0" rx="6" ry="9" transform="rotate(90 -10 0)"/>
+    </g>
+    <circle r="4.5" fill="#c28b22"/>
+  </g><g transform="translate(308 306) scale(0.8)">
+    <g fill="#ffd45c">
+      <ellipse cx="0" cy="-10" rx="6" ry="9"/><ellipse cx="10" cy="0" rx="6" ry="9" transform="rotate(90 10 0)"/>
+      <ellipse cx="0" cy="10" rx="6" ry="9"/><ellipse cx="-10" cy="0" rx="6" ry="9" transform="rotate(90 -10 0)"/>
+    </g>
+    <circle r="4.5" fill="#c28b22"/>
+  </g><g transform="translate(284 312) scale(0.7)">
+    <g fill="#ffd45c">
+      <ellipse cx="0" cy="-10" rx="6" ry="9"/><ellipse cx="10" cy="0" rx="6" ry="9" transform="rotate(90 10 0)"/>
+      <ellipse cx="0" cy="10" rx="6" ry="9"/><ellipse cx="-10" cy="0" rx="6" ry="9" transform="rotate(90 -10 0)"/>
+    </g>
+    <circle r="4.5" fill="#c28b22"/>
+  </g>
+  </g>
+  <g transform="translate(560 264) scale(1.05)">
+    <g transform="translate(54 374) rotate(-158) scale(0.95)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(326 376) rotate(-22) scale(0.9)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <ellipse cx="200" cy="386" rx="132" ry="24" fill="#4a2c0a" opacity=".22"/>
+    <path d="M130 152 L130 166 C118 182 78 194 78 250 L78 344 Q78 384 124 386 L276 386 Q322 384 322 344 L322 250 C322 194 282 182 270 166 L270 152 Z" fill="url(#gheeCream)" stroke="#a87b34" stroke-opacity=".38" stroke-width="2"/>
+    <ellipse cx="200" cy="374" rx="98" ry="14" fill="#a27020" opacity=".2"/>
+    <path d="M116 236 C110 272 110 314 124 342" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="9" stroke-linecap="round"/>
+    <path d="M294 244 C298 282 296 318 286 344" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+    <rect x="124" y="142" width="152" height="26" rx="10" fill="#fff" fill-opacity=".3" stroke="#a87b34" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="118" y="94" width="164" height="60" rx="16" fill="url(#lidGold)" stroke="#7f541b" stroke-opacity=".45" stroke-width="2"/>
+    <rect x="128" y="101" width="144" height="9" rx="4.5" fill="#fff" opacity=".4"/>
+    <rect x="114" y="144" width="172" height="13" rx="6.5" fill="#b67d2a"/>
+    <g>
+    <rect x="122" y="204" width="156" height="134" rx="12" fill="url(#labelCream)" stroke="#c9ad7f" stroke-width="1.2"/>
+    <rect x="127" y="209" width="146" height="124" rx="7" fill="none" stroke="#a87525" stroke-opacity=".35" stroke-width="1"/>
+    <g transform="translate(200 226.78)">
+    <path d="M-3 1 C-3 -6 2 -10 9 -11 C10 -4 6 1 -1 1 Z" fill="#a87525"/>
+    <path d="M-6 5 C-2 0 2 -3 7 -5" stroke="#a87525" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+    <text x="200" y="245.54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="3.0" fill="#a87525">SHUDDHO</text>
+    <line x1="168.8" x2="231.2" y1="256.26" y2="256.26" stroke="#a87525" stroke-opacity=".55" stroke-width="1"/>
+    <text x="200" y="283.7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#3b2a15">Pure Gawa</text><text x="200" y="304.3" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#3b2a15">Ghee</text>
+    <text x="200" y="328.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#8b6f4d">1 KG • SLOW-CHURNED</text>
+  </g>
+    <g>
+      <ellipse cx="88" cy="386" rx="50" ry="14" fill="#4a2c0a" opacity=".16"/>
+      <ellipse cx="88" cy="378" rx="44" ry="14" fill="url(#labelCream)" stroke="#c9ad7f" stroke-width="2"/>
+      <rect x="58" y="352" width="30" height="26" rx="6" fill="#fff9e2" stroke="#d8c08a"/>
+      <rect x="82" y="346" width="32" height="30" rx="6" fill="#fffdf2" stroke="#d8c08a"/>
+      <rect x="72" y="336" width="28" height="26" rx="6" fill="#fff4d0" stroke="#d8c08a"/>
+    </g>
+  </g>
+  <g transform="translate(228 252) scale(1.36)">
+    <g transform="translate(58 370) rotate(-160) scale(1)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(322 378) rotate(-20) scale(0.9)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <ellipse cx="200" cy="384" rx="122" ry="22" fill="#4a2c0a" opacity=".22"/>
+    <path d="M150 116 L150 138 C146 164 96 178 96 238 L96 344 Q96 384 138 386 L262 386 Q304 384 304 344 L304 238 C304 178 254 164 250 138 L250 116 Z" fill="url(#honeyGold)" stroke="#8d5c20" stroke-opacity=".4" stroke-width="2"/>
+    <ellipse cx="200" cy="374" rx="78" ry="13" fill="#5c3208" opacity=".22"/>
+    <path d="M166 146 C154 160 128 174 122 208" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="9" stroke-linecap="round"/>
+    <path d="M118 240 C114 280 114 316 124 342" fill="none" stroke="#fff" stroke-opacity=".36" stroke-width="7" stroke-linecap="round"/>
+    <path d="M286 244 C290 286 288 322 278 346" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="5" stroke-linecap="round"/>
+    <rect x="142" y="98" width="116" height="26" rx="10" fill="#fff" fill-opacity=".28" stroke="#8d5c20" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="134" y="46" width="132" height="58" rx="14" fill="url(#lidGold)" stroke="#7f541b" stroke-opacity=".45" stroke-width="2"/>
+    <rect x="144" y="53" width="112" height="9" rx="4.5" fill="#fff" opacity=".4"/>
+    <g stroke="#7f541b" stroke-opacity=".22" stroke-width="2">
+      <line x1="156" y1="68" x2="156" y2="94"/><line x1="176" y1="68" x2="176" y2="94"/><line x1="196" y1="68" x2="196" y2="94"/><line x1="216" y1="68" x2="216" y2="94"/><line x1="236" y1="68" x2="236" y2="94"/>
+    </g>
+    <rect x="130" y="94" width="140" height="13" rx="6.5" fill="#b67d2a"/>
+    <g>
+    <rect x="124" y="204" width="152" height="134" rx="12" fill="url(#labelCream)" stroke="#c9ad7f" stroke-width="1.2"/>
+    <rect x="129" y="209" width="142" height="124" rx="7" fill="none" stroke="#a87525" stroke-opacity=".35" stroke-width="1"/>
+    <g transform="translate(200 226.78)">
+    <path d="M-3 1 C-3 -6 2 -10 9 -11 C10 -4 6 1 -1 1 Z" fill="#a87525"/>
+    <path d="M-6 5 C-2 0 2 -3 7 -5" stroke="#a87525" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+    <text x="200" y="245.54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="3.0" fill="#a87525">SHUDDHO</text>
+    <line x1="169.6" x2="230.4" y1="256.26" y2="256.26" stroke="#a87525" stroke-opacity=".55" stroke-width="1"/>
+    <text x="200" y="283.7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#3b2a15">Sundarban</text><text x="200" y="305.3" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#3b2a15">Honey</text>
+    <text x="200" y="328.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#8b6f4d">1 KG • RAW WILD</text>
+  </g>
+    <g transform="translate(306 96) rotate(-17)">
+    <rect x="-3" y="0" width="16" height="170" rx="8" fill="url(#wood)"/>
+    <rect x="-3" y="0" width="6" height="170" rx="3" fill="#fff" opacity=".18"/>
+    <rect x="-15" y="160" width="40" height="9" rx="4.5" fill="#d59d58"/>
+    <rect x="-19" y="171" width="48" height="9" rx="4.5" fill="#c68a44"/>
+    <rect x="-15" y="182" width="40" height="9" rx="4.5" fill="#b97b36"/>
+    <path d="M-9 191 h28 v33 q0 15 -14 21 q-14 -6 -14 -21 z" fill="#b97b36"/>
+    <path d="M10 242 q6 22 -2 34" stroke="#e7a628" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="8" cy="281" r="5.5" fill="#e7a628"/>
+  </g>
+  </g>
+  <g transform="translate(-34 622) scale(0.98)">
+    <g transform="translate(42 352) rotate(-155) scale(0.95)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(344 344) rotate(-24) scale(0.82)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <ellipse cx="200" cy="386" rx="144" ry="24" fill="#4a2c0a" opacity=".2"/>
+    <path d="M62 296 C70 356 114 396 200 396 C286 396 330 356 338 296 Z" fill="url(#ceramic)" stroke="#c9b38e" stroke-width="2"/>
+    <ellipse cx="200" cy="296" rx="138" ry="36" fill="#f4e8d4" stroke="#c9b38e" stroke-width="2"/>
+    <g transform="translate(200 204) rotate(-8)">
+    <ellipse rx="25" ry="16" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.5" cy="-4.8" rx="12.0" ry="2.9" fill="#fff" opacity=".14"/>
+    <circle cx="23" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(164 220) rotate(-24)">
+    <ellipse rx="26" ry="17" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.7" cy="-5.1" rx="12.5" ry="3.1" fill="#fff" opacity=".14"/>
+    <circle cx="24" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(236 220) rotate(16)">
+    <ellipse rx="26" ry="17" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.7" cy="-5.1" rx="12.5" ry="3.1" fill="#fff" opacity=".14"/>
+    <circle cx="24" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(134 242) rotate(-32)">
+    <ellipse rx="27" ry="18" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.9" cy="-5.4" rx="13.0" ry="3.2" fill="#fff" opacity=".14"/>
+    <circle cx="25" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(176 244) rotate(-10)">
+    <ellipse rx="28" ry="19" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.2" cy="-5.7" rx="13.4" ry="3.4" fill="#fff" opacity=".14"/>
+    <circle cx="26" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(218 242) rotate(8)">
+    <ellipse rx="28" ry="19" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.2" cy="-5.7" rx="13.4" ry="3.4" fill="#fff" opacity=".14"/>
+    <circle cx="26" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(260 244) rotate(24)">
+    <ellipse rx="27" ry="18" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.9" cy="-5.4" rx="13.0" ry="3.2" fill="#fff" opacity=".14"/>
+    <circle cx="25" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(112 268) rotate(-18)">
+    <ellipse rx="28" ry="19" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.2" cy="-5.7" rx="13.4" ry="3.4" fill="#fff" opacity=".14"/>
+    <circle cx="26" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(154 270) rotate(-6)">
+    <ellipse rx="29" ry="20" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.4" cy="-6.0" rx="13.9" ry="3.6" fill="#fff" opacity=".14"/>
+    <circle cx="27" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(198 268) rotate(2)">
+    <ellipse rx="29" ry="20" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.4" cy="-6.0" rx="13.9" ry="3.6" fill="#fff" opacity=".14"/>
+    <circle cx="27" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(242 270) rotate(12)">
+    <ellipse rx="29" ry="20" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.4" cy="-6.0" rx="13.9" ry="3.6" fill="#fff" opacity=".14"/>
+    <circle cx="27" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(284 268) rotate(22)">
+    <ellipse rx="28" ry="19" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.2" cy="-5.7" rx="13.4" ry="3.4" fill="#fff" opacity=".14"/>
+    <circle cx="26" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(128 290) rotate(-12)">
+    <ellipse rx="27" ry="18" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.9" cy="-5.4" rx="13.0" ry="3.2" fill="#fff" opacity=".14"/>
+    <circle cx="25" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(172 290) rotate(-2)">
+    <ellipse rx="28" ry="19" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.2" cy="-5.7" rx="13.4" ry="3.4" fill="#fff" opacity=".14"/>
+    <circle cx="26" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(218 290) rotate(8)">
+    <ellipse rx="28" ry="19" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-6.2" cy="-5.7" rx="13.4" ry="3.4" fill="#fff" opacity=".14"/>
+    <circle cx="26" cy="0" r="2.2" fill="#2a150d"/>
+  </g><g transform="translate(264 290) rotate(16)">
+    <ellipse rx="27" ry="18" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.9" cy="-5.4" rx="13.0" ry="3.2" fill="#fff" opacity=".14"/>
+    <circle cx="25" cy="0" r="2.2" fill="#2a150d"/>
+  </g>
+    <g transform="translate(350 376) rotate(-24)">
+    <ellipse rx="26" ry="17" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.7" cy="-5.1" rx="12.5" ry="3.1" fill="#fff" opacity=".14"/>
+    <circle cx="24" cy="0" r="2.2" fill="#2a150d"/>
+  </g>
+    <g transform="translate(372 391) rotate(12)">
+    <ellipse rx="25" ry="16" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.5" cy="-4.8" rx="12.0" ry="2.9" fill="#fff" opacity=".14"/>
+    <circle cx="23" cy="0" r="2.2" fill="#2a150d"/>
+  </g>
+    <g>
+    <rect x="118" y="346" width="164" height="48" rx="9" fill="url(#labelCream)" stroke="#c9ad7f" stroke-width="1.2"/>
+    <circle cx="132" cy="370" r="2.5" fill="#a87525"/>
+    <text x="204" y="368.56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#3b2a15">Ajwa Dates</text>
+    <text x="204" y="383.44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="700" letter-spacing="1.2" fill="#8b6f4d">PREMIUM • 1 KG</text>
+  </g>
+  </g>
+  <g transform="translate(432 620) scale(0.98)">
+    <g transform="translate(58 356) rotate(-150) scale(0.95)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(338 360) rotate(-26) scale(0.9)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leaf)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <ellipse cx="200" cy="384" rx="150" ry="24" fill="#4a2c0a" opacity=".2"/>
+    <ellipse cx="200" cy="370" rx="148" ry="36" fill="url(#ceramic)" stroke="#c9b38e" stroke-width="2"/>
+    <ellipse cx="200" cy="366" rx="116" ry="24" fill="#eadbc2"/>
+    <g transform="rotate(-4 150 330)">
+      <rect x="64" y="296" width="168" height="82" rx="20" fill="url(#gurGrad)" stroke="#5b2e0a" stroke-opacity=".45" stroke-width="2"/>
+      <rect x="76" y="304" width="144" height="10" rx="5" fill="#fff" opacity=".14"/>
+      <path d="M88 322 q10 22 4 44" stroke="#5b2e0a" stroke-opacity=".2" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(5 262 326)">
+      <rect x="184" y="292" width="146" height="82" rx="20" fill="url(#gurGrad)" stroke="#5b2e0a" stroke-opacity=".45" stroke-width="2"/>
+      <rect x="196" y="300" width="122" height="10" rx="5" fill="#fff" opacity=".12"/>
+    </g>
+    <g transform="rotate(-6 180 264)">
+      <rect x="104" y="222" width="164" height="86" rx="22" fill="url(#gurGrad)" stroke="#5b2e0a" stroke-opacity=".45" stroke-width="2"/>
+      <rect x="118" y="231" width="136" height="11" rx="5.5" fill="#fff" opacity=".17"/>
+    </g>
+    <g transform="rotate(14 315 300)">
+      <path d="M282 306 L318 284 L344 276 L352 306 L334 330 L298 332 Z" fill="url(#gurInner)" stroke="#9b5b20" stroke-opacity=".4" stroke-width="2"/>
+      <circle cx="318" cy="300" r="2.4" fill="#8d4d18" opacity=".5"/><circle cx="330" cy="312" r="2" fill="#8d4d18" opacity=".5"/><circle cx="327" cy="292" r="1.8" fill="#fff" opacity=".35"/>
+    </g>
+    <g>
+    <rect x="119" y="350" width="162" height="48" rx="9" fill="url(#labelCream)" stroke="#c9ad7f" stroke-width="1.2"/>
+    <circle cx="133" cy="374" r="2.5" fill="#a87525"/>
+    <text x="204" y="372.56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3b2a15">Patali Gur</text>
+    <text x="204" y="387.44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="700" letter-spacing="1.2" fill="#8b6f4d">2 KG • WINTER HARVEST</text>
+  </g>
+    <g fill="#9b5b20" opacity=".55">
+      <circle cx="56" cy="388" r="2.4"/><circle cx="346" cy="378" r="2"/><circle cx="358" cy="392" r="2.6"/>
+    </g>
+  </g>
+  <g>
+    <g transform="translate(400 1002) rotate(22) scale(1)">
+    <path d="M-32 0 C-20 -21 16 -21 32 0 C16 21 -20 21 -32 0 Z" fill="url(#almond)" stroke="#6e4323" stroke-width="1.5"/>
+    <path d="M-20 0 C-6 -8 8 -7 22 0" fill="none" stroke="#f1c999" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(438 1016) rotate(-16)">
+    <ellipse rx="26" ry="17" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.7" cy="-5.1" rx="12.5" ry="3.1" fill="#fff" opacity=".14"/>
+    <circle cx="24" cy="0" r="2.2" fill="#2a150d"/>
+  </g>
+    <g transform="translate(470 994) rotate(-28) scale(0.92)">
+    <path d="M-32 0 C-20 -21 16 -21 32 0 C16 21 -20 21 -32 0 Z" fill="url(#almond)" stroke="#6e4323" stroke-width="1.5"/>
+    <path d="M-20 0 C-6 -8 8 -7 22 0" fill="none" stroke="#f1c999" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(372 1028) rotate(10)">
+    <ellipse rx="24" ry="16" fill="url(#dateGrad)" stroke="#2a150d" stroke-width="1.5"/>
+    <ellipse cx="-5.3" cy="-4.8" rx="11.5" ry="2.9" fill="#fff" opacity=".14"/>
+    <circle cx="22" cy="0" r="2.2" fill="#2a150d"/>
+  </g>
+  </g>
+  <g opacity=".85">
+    <g transform="translate(40 1088) rotate(4) scale(1.2)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(856 1090) rotate(172) scale(1.1)">
+    <path d="M0 0 C24 -36 70 -42 104 0 C70 42 24 36 0 0 Z" fill="url(#leafDark)"/>
+    <path d="M8 0 H92" stroke="#fff" stroke-opacity=".26" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>
