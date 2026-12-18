@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { ChevronDown, ChevronRight, Heart, Menu, Phone, Search, ShoppingBag, Truck, X } from 'lucide-react';
 import { CATEGORIES, FREE_DELIVERY_THRESHOLD } from '../data.js';
 import { formatPrice } from '../utils.js';
@@ -33,6 +34,8 @@ export default function Header({ route, cartCount, wishlistCount, onOpenCart, on
   const [menuOpen, setMenuOpen] = useState(false);
   const [catOpen, setCatOpen] = useState(false);
   const ddRef = useRef(null);
+  const menuBtnRef = useRef(null);
+  const menuCloseRef = useRef(null);
 
   useEffect(() => {
     setQuery(searchValue);
@@ -57,9 +60,17 @@ export default function Header({ route, cartCount, wishlistCount, onOpenCart, on
     document.addEventListener('keydown', onKey);
     const previous = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+    menuCloseRef.current?.focus();
+    const desktop = window.matchMedia('(min-width: 961px)');
+    const onDesktop = (event) => {
+      if (event.matches) setMenuOpen(false);
+    };
+    desktop.addEventListener('change', onDesktop);
     return () => {
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = previous;
+      desktop.removeEventListener('change', onDesktop);
+      menuBtnRef.current?.focus();
     };
   }, [menuOpen]);
 
@@ -91,7 +102,7 @@ export default function Header({ route, cartCount, wishlistCount, onOpenCart, on
       <header className="site-header">
         <div className="header-main">
           <div className="container header-inner">
-            <button type="button" className="icon-btn menu-btn" onClick={() => setMenuOpen(true)} aria-label="Open menu">
+            <button type="button" className="icon-btn menu-btn" ref={menuBtnRef} onClick={() => setMenuOpen(true)} aria-label="Open menu">
               <Menu size={22} />
             </button>
 
@@ -193,11 +204,11 @@ export default function Header({ route, cartCount, wishlistCount, onOpenCart, on
           </div>
         </nav>
 
-        {menuOpen && (
+        {menuOpen && createPortal(
           <div className="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
             <div className="mobile-menu-head container">
               <Brand onClick={() => setMenuOpen(false)} />
-              <button type="button" className="icon-btn" onClick={() => setMenuOpen(false)} aria-label="Close menu">
+              <button type="button" className="icon-btn" ref={menuCloseRef} onClick={() => setMenuOpen(false)} aria-label="Close menu">
                 <X size={22} />
               </button>
             </div>
@@ -243,7 +254,8 @@ export default function Header({ route, cartCount, wishlistCount, onOpenCart, on
                 <p>Free delivery on orders of {formatPrice(FREE_DELIVERY_THRESHOLD)} or more.</p>
               </div>
             </div>
-          </div>
+          </div>,
+          document.body,
         )}
       </header>
     </>
